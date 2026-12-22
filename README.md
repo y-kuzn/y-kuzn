@@ -10,4 +10,4 @@ Between experiments, I write Python tools to check the geometry of fibril models
 
 One thing I can share is **[BenchQuest](https://github.com/y-kuzn/kplabliterature)**. I built it to compare experimental conditions across papers because “I’m sure I saw the salt concentration somewhere” is a terrible way to navigate seventeen open PDFs.
 
-[LinkedIn](https://www.linkedin.com/in/yevheniiakuznietsova/) · [ORCID](https://orcid.org/0000-0002-6393-4340)
+[LinkedIn](https://www.linkedin.com/in/yevheniiakuznietsova/) · [ORCID](https://orcid.org/0009-0006-4240-9455)
